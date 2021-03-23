@@ -1,0 +1,1 @@
+this section is dedicated ti high level application flux
